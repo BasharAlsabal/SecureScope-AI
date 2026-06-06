@@ -93,6 +93,24 @@ Dashboard + PDF Reports
 7. Users can download a PDF report.
 
 ---
+## Screenshots
+
+### Dashboard
+
+![Dashboard](screenshots/Screenshot%20(1466).png)
+
+### Full Scan Results
+
+![Results](screenshots/Screenshot%20(1467).png)
+
+### Discovery Scanner
+
+![Discovery](screenshots/Screenshot%20(1468).png)
+
+### Open Ports
+
+![Ports](screenshots/Screenshot%20(1469).png)
+
 
 ## Installation
 
