@@ -1,0 +1,25 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/app/__pycache__/
+backend/app/**/__pycache__/
+*.pyc
+
+# Database and reports
+backend/securescope.db
+backend/reports/
+*.pdf
+
+# Environment files
+backend/.env
+.env
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+
+# System
+.DS_Store
+Thumbs.db
